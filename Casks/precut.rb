@@ -1,6 +1,6 @@
 cask "precut" do
-  version "0.9.0"
-  sha256 "d86094f479db2941188048ecfa969cff0aa25d7781ec540604a711ef41d69511"
+  version "0.10.0"
+  sha256 "8ed616db6015c05f4d1171f47414738ef4cbe9a6703ebe140fb653e1758448e5"
 
   url "https://github.com/alimzysworld/precut/releases/download/v#{version}/precut.dmg"
   name "precut"
